@@ -67,7 +67,7 @@ export default function ProjectDetails({
         <div className="aspect-video overflow-hidden rounded-xl">
           <ProjectImage project={project} />
         </div>
-        <p className="mt-6 text-xs tabular-nums text-muted">{project.date}</p>
+        <p className="mt-6 text-xs tabular-nums text-muted">{project.company && <span className="font-medium text-primary">{project.company} · </span>}{project.date}</p>
         <h2 id="project-title" className="mt-1 text-2xl font-semibold tracking-tight text-heading">
           {project.title}
         </h2>
@@ -101,14 +101,14 @@ export default function ProjectDetails({
         )}
 
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-          <a
+          {project.github && (<a
             href={project.github}
             target="_blank"
             rel="noreferrer"
             className="flex min-h-11 flex-1 items-center justify-center rounded-lg text-sm font-medium ring-1 ring-line hover:ring-primary"
           >
             View Code
-          </a>
+          </a>)}
           {project.webapp && (
             <a
               href={project.webapp}

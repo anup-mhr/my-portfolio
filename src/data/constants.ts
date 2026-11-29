@@ -45,27 +45,27 @@ export const skills: SkillGroup[] = [
       {
         name: "TypeScript",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg",
+          "/assets/icons/typescript-original.svg",
       },
       {
         name: "JavaScript",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg",
+          "/assets/icons/javascript-original.svg",
       },
       {
         name: "SQL",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuresqldatabase/azuresqldatabase-original.svg",
+          "/assets/icons/azuresqldatabase-original.svg",
       },
       {
         name: "Python",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
+          "/assets/icons/python-original.svg",
       },
       {
         name: "Java",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg",
+          "/assets/icons/java-original.svg",
       },
     ],
   },
@@ -75,37 +75,37 @@ export const skills: SkillGroup[] = [
       {
         name: "React",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
+          "/assets/icons/react-original.svg",
       },
       {
         name: "Next.js",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg",
+          "/assets/icons/nextjs-original.svg",
       },
       {
         name: "Vite",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg",
+          "/assets/icons/vitejs-original.svg",
       },
       {
         name: "Tailwind CSS",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg",
+          "/assets/icons/tailwindcss-original.svg",
       },
       {
         name: "Apollo Client",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apollographql/apollographql-original.svg",
+          "/assets/icons/apollographql-original.svg",
       },
       {
         name: "Zustand",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
+          "/assets/icons/react-original.svg",
       },
       {
         name: "React Native",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
+          "/assets/icons/react-original.svg",
       },
     ],
   },
@@ -115,37 +115,37 @@ export const skills: SkillGroup[] = [
       {
         name: "Node.js",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg",
+          "/assets/icons/nodejs-original.svg",
       },
       {
         name: "GraphQL",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg",
+          "/assets/icons/graphql-plain.svg",
       },
       {
         name: "Apollo Server",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apollographql/apollographql-original.svg",
+          "/assets/icons/apollographql-original.svg",
       },
       {
         name: "Express.js",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg",
+          "/assets/icons/express-original.svg",
       },
       {
         name: "NestJS",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg",
+          "/assets/icons/nestjs-original.svg",
       },
       {
         name: "REST APIs",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg",
+          "/assets/icons/fastapi-original.svg",
       },
       {
         name: "Socket.io",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/socketio/socketio-original.svg",
+          "/assets/icons/socketio-original.svg",
       },
     ],
   },
@@ -155,32 +155,32 @@ export const skills: SkillGroup[] = [
       {
         name: "MySQL",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg",
+          "/assets/icons/mysql-original.svg",
       },
       {
         name: "Postgres",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg",
+          "/assets/icons/postgresql-original.svg",
       },
       {
         name: "MongoDB",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg",
+          "/assets/icons/mongodb-original.svg",
       },
       {
         name: "Redis",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg",
+          "/assets/icons/redis-original.svg",
       },
       {
         name: "DynamoDB",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dynamodb/dynamodb-original.svg",
+          "/assets/icons/dynamodb-original.svg",
       },
       {
         name: "OpenSearch",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opensearch/opensearch-original.svg",
+          "/assets/icons/opensearch-original.svg",
       },
     ],
   },
@@ -190,52 +190,52 @@ export const skills: SkillGroup[] = [
       {
         name: "AWS Lambda",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg",
+          "/assets/icons/amazonwebservices.svg",
       },
       {
         name: "API Gateway",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg",
+          "/assets/icons/amazonwebservices.svg",
       },
       {
         name: "RDS / S3 / SES / SQS",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg",
+          "/assets/icons/amazonwebservices.svg",
       },
       {
         name: "EventBridge",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg",
+          "/assets/icons/amazonwebservices.svg",
       },
       {
         name: "Bedrock",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg",
+          "/assets/icons/amazonwebservices.svg",
       },
       {
         name: "EC2 / Firehose / Athena",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg",
+          "/assets/icons/amazonwebservices.svg",
       },
       {
         name: "AWS CDK",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg",
+          "/assets/icons/amazonwebservices.svg",
       },
       {
         name: "Serverless Framework",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg",
+          "/assets/icons/amazonwebservices.svg",
       },
       {
         name: "GitHub Actions",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg",
+          "/assets/icons/githubactions-original.svg",
       },
       {
         name: "Docker",
         image:
-          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg",
+          "/assets/icons/docker-original.svg",
       },
     ],
   },
@@ -247,7 +247,7 @@ export const experiences: Experience[] = [
     role: "Mid Full Stack Developer",
     company: "Ghum Nepal Innovation",
     location: "Kathmandu, Nepal",
-    date: "Feb 2026 - Present",
+    date: "Feb 2026 - Sep 2026",
     desc: "Building production SaaS and marketplace systems using TypeScript, Node.js, GraphQL, React and AWS.",
     highlights: [
       "Architected a multi-tenant SaaS platform with tenant-isolated data, subscription and entitlement management, billing, automated tenant provisioning and database migrations.",
@@ -330,12 +330,95 @@ export const education: Education[] = [
 
 export const projects: Project[] = [
   {
+    id: 100,
+    title: "GhumNepal",
+    company: "Ghum Nepal Innovation",
+    date: "Feb 2026 - Sep 2026",
+    description:
+      "Online booking marketplace for homestays, hotels, resorts and guesthouses across Nepal. Built an Amazon Bedrock AI trip planner, OpenSearch-powered property search, Stripe payment workflows, loyalty and coupon systems, and multi-channel notifications.",
+    image: "/assets/projects/ghumnepal.webp",
+    tags: ["Next.js", "TypeScript", "GraphQL", "AWS", "Bedrock", "OpenSearch", "Stripe"],
+    categories: ["Fullstack", "AI Integration"],
+    webapp: "https://ghumnepal.com",
+  },
+  {
+    id: 101,
+    title: "ghumSign",
+    company: "Ghum Nepal Innovation",
+    date: "Feb 2026 - Sep 2026",
+    description:
+      "Digital signature SaaS legally binding under Nepal's Electronic Transaction Act, 2063. Features OTP-verified signing, bulk sending, reusable templates, PDF stamping, tamper-evident audit trails, SMS notifications and NPKI/DSC government-certified certificate sealing.",
+    image: "/assets/projects/ghumsign.webp",
+    tags: ["React", "Node.js", "TypeScript", "GraphQL", "AWS Lambda", "S3"],
+    categories: ["Fullstack", "Backend"],
+    webapp: "https://ghumsign.com",
+  },
+  {
+    id: 102,
+    title: "ghumCloud",
+    company: "Ghum Nepal Innovation",
+    date: "Feb 2026 - Sep 2026",
+    description:
+      "Multi-tenant business software platform hosting Ghum Nepal Innovation products like ghumSign and the upcoming ghumPMS. Tenant-isolated data, subscription and entitlement management, billing, automated tenant provisioning and database migrations.",
+    image: "/assets/projects/ghumcloud.webp",
+    tags: ["TypeScript", "Node.js", "GraphQL", "AWS CDK", "Postgres", "GitHub Actions"],
+    categories: ["Fullstack", "Backend"],
+    webapp: "https://ghumcloud.com",
+  },
+  {
+    id: 103,
+    title: "KeepMe AI Agent",
+    company: "Palmmind Technology",
+    date: "Nov 2024 - Feb 2026",
+    description:
+      "SaaS control centre for Keepme's AI-powered sales agents, helping fitness clubs engage prospects and convert them into members with automated conversations.",
+    image: "/assets/projects/keepme.webp",
+    tags: ["React", "Node.js", "NestJS", "OpenAI", "MongoDB", "Docker"],
+    categories: ["Fullstack", "AI Integration"],
+    webapp: "https://agent.keepme.ai",
+  },
+  {
+    id: 104,
+    title: "Palmmind Website",
+    company: "Palmmind Technology",
+    date: "Nov 2024 - Feb 2026",
+    description:
+      "SEO-friendly Next.js company website for Palmmind Technology, powered by a Strapi headless CMS dashboard so the team can update content without code changes.",
+    image: "/assets/projects/palmmind.webp",
+    tags: ["Next.js", "React", "Strapi", "Tailwind CSS", "SEO"],
+    categories: ["Frontend"],
+    webapp: "https://palmmind.com",
+  },
+  {
+    id: 105,
+    title: "Palmmind Dashboard",
+    company: "Palmmind Technology",
+    date: "Nov 2024 - Feb 2026",
+    description:
+      "SaaS dashboard for Palmmind's AI products where clients manage their chatbots, conversations, integrations and analytics, with 10+ third-party API integrations.",
+    image: "/assets/projects/palmmind-dashboard.webp",
+    tags: ["React", "Node.js", "NestJS", "MongoDB", "Docker"],
+    categories: ["Fullstack"],
+  },
+  {
+    id: 106,
+    title: "Akuzeliang",
+    company: "Palmmind Technology",
+    date: "Nov 2024 - Feb 2026",
+    description:
+      "Portfolio website for designer Aku Zeliang showcasing furniture and object collections such as Tekirak, Bauhaus and Angkha, plus interior and design studio projects.",
+    image: "/assets/projects/akuzeliang.webp",
+    tags: ["Next.js", "React", "Tailwind CSS"],
+    categories: ["Fullstack"],
+    webapp: "https://akuzeliang.com",
+  },
+  {
     id: 0,
     title: "talk-to-ai-agent-openai-webRTC",
     date: "Dec 2024 - Jan 2025",
     description:
       "Demonstrates how to connect your business with AI Agent (Openai WebRTC) with RAG functionalities",
-    image: "/assets/ai-agent-webrtc.png",
+    image: "/assets/projects/ai-agent-webrtc.webp",
     tags: ["React Js", "Node Js", "Express Js", "Typescript", "Open AI"],
     categories: ["Fullstack", "Frontend", "Backend", "AI Integration"],
     github: "https://github.com/anup-mhr/talk-to-ai-agent-openai-webRTC-.git",
@@ -346,8 +429,7 @@ export const projects: Project[] = [
     date: "Dec 2025 - Dec 2025",
     description:
       "Using OpenAI Realtime API to build a Twilio Voice AI assistant with Node.js",
-    image:
-      "https://th.bing.com/th/id/OIP.q7Qs4-t2b1KXdSzUh8_w5wHaHa?rs=1&pid=ImgDetMain",
+    image: "/assets/projects/twilio-openai-rtc.webp",
     tags: ["Open AI", "Twilio", "Node Js", "Express Js", "ws", "Socket.io"],
     categories: ["AI Integration", "Backend"],
     github: "https://github.com/anup-mhr/twilio-openai-RTC.git",
@@ -359,7 +441,7 @@ export const projects: Project[] = [
     date: "Feb 2024 - Mar 2024",
     description:
       "Google Meet like appication where one can create room and share room id and chat as well as video call",
-    image: "/assets/lets-meet.jpeg",
+    image: "/assets/projects/lets-meet.webp",
     tags: [
       "React Js",
       "Postgres",
@@ -379,35 +461,11 @@ export const projects: Project[] = [
     date: "May 2024 - May 2024",
     description:
       "All time solution for instantly drawing your ideas and downloading",
-    image: "/assets/ArtCanvas.jpeg",
+    image: "/assets/projects/artcanvas.webp",
     tags: ["HTML", "CSS", "javascript", "React", "Shadcn"],
     categories: ["Frontend"],
     github: "https://github.com/anup-mhr/ArtCanvas.git",
     webapp: "https://art-canvass.netlify.app/",
-  },
-  {
-    id: 4,
-    title: "EveryShop",
-    date: "Oct 2024 - Oct 2023",
-    description:
-      "Everyday use of shopping with our E-commerce Web App. User-friendly interface and seamless synchronization across devices make it a must-have for staying productive on the go",
-    image: "/assets/everyshop.jpeg",
-    tags: ["HTML", "CSS", "Javascript"],
-    categories: ["Frontend"],
-    github: "https://github.com/anup-mhr/E-commerce-vanilla-js.git",
-    webapp: "https://everyshop-anup.netlify.app/",
-  },
-  {
-    id: 5,
-    title: "NewsWave",
-    date: "July 2023 - July 2023",
-    description:
-      "A news portal with an easy-to-use interface where different types of news can be found",
-    image: "/assets/newswave.PNG",
-    tags: ["React Js", "Bootstrap", "Api"],
-    categories: ["Frontend"],
-    github: "https://github.com/anup-mhr/NewsWave.git",
-    webapp: "https://anup-newswave.netlify.app/",
   },
 
   {
@@ -416,7 +474,7 @@ export const projects: Project[] = [
     date: "Fev 2023- Apr 2023",
     description:
       "A portal for efficiently booking desired seats and tickets for your upcoming movies",
-    image: "/assets/AM-Movies-pic.png",
+    image: "/assets/projects/am-movies.webp",
     tags: ["Html", "CSS", "Javascript", "Java", "MySQL"],
     categories: ["Fullstack", "Frontend", "Backend"],
     github: "https://github.com/anup-mhr/movie-ticket-booking.github.io.git",
@@ -427,7 +485,7 @@ export const projects: Project[] = [
     date: "Nov 2023 - Jan 2024",
     description:
       "IoT project where locomotion of Snake is implemented along with camera and mobile control.",
-    image: "/assets/viper-vision.jpg",
+    image: "/assets/projects/viper-vision.webp",
     tags: ["IoI", "C++"],
     categories: ["IoT"],
     github: "https://github.com/anup-mhr/Viper-Vision.git",
@@ -450,29 +508,5 @@ export const projects: Project[] = [
       },
     ],
   },
-  {
-    id: 8,
-    title: "Todo-List",
-    date: "Oct 2023 - Oct 2023 ",
-    description:
-      "A simple Todo-List app where user can create a list of tasks and mark them as done.",
-    image: "/assets/todo.png",
-    tags: ["HTML", "CSS", "Javascript"],
-    categories: ["Frontend"],
-    github: "https://github.com/anup-mhr/todo-javascript.git",
-    webapp: "https://mytodo-vanilla-js.netlify.app",
-  },
 
-  {
-    id: 9,
-    title: "Trafalgal",
-    date: " Dec 2022 - Jan 2023",
-    description:
-      "A healthcare website where user can book appointments with doctors and see their respective timings.",
-    image: "/assets/trafagal-pic.PNG",
-    tags: ["Html", "CSS", "Javascript"],
-    categories: ["Frontend"],
-    github: "https://github.com/anup-mhr/healthcare-website.git",
-    webapp: "https://anup-mhr.github.io/healthcare-website/",
-  },
 ];

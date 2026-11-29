@@ -23,7 +23,8 @@ export interface Project {
   image: string;
   tags: string[];
   categories: ProjectCategory[];
-  github: string;
+  github?: string;
+  company?: string;
   webapp?: string;
   member?: Member[];
 }

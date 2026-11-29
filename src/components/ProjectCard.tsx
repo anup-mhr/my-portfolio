@@ -28,7 +28,14 @@ export default function ProjectCard({
       </div>
 
       <div className={`flex flex-1 flex-col gap-3 ${featured ? "p-6 md:p-10" : "p-5"}`}>
-        <p className="text-xs tabular-nums text-muted">{project.date}</p>
+        <div className="flex flex-wrap items-center gap-2 text-xs">
+          {project.company && (
+            <span className="rounded-full bg-primary/10 px-2.5 py-0.5 font-medium text-primary">
+              {project.company}
+            </span>
+          )}
+          <span className="tabular-nums text-muted">{project.date}</span>
+        </div>
         <h3
           className={`font-semibold leading-snug tracking-tight text-heading ${featured ? "text-xl md:text-2xl" : ""}`}
         >
@@ -64,14 +71,14 @@ export default function ProjectCard({
               Live demo <span aria-hidden="true">{"\u00a0\u2197"}</span>
             </a>
           )}
-          <a
+          {project.github && (<a
             href={project.github}
             target="_blank"
             rel="noreferrer"
             className="inline-flex min-h-11 items-center px-2 text-muted hover:text-heading"
           >
             Source <span aria-hidden="true">{"\u00a0\u2197"}</span>
-          </a>
+          </a>)}
           <span aria-hidden="true" className="ml-auto px-2 text-muted transition-colors group-hover:text-primary">
             Details {"\u2192"}
           </span>
