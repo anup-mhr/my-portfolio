@@ -17,13 +17,13 @@ export const EMAILJS = {
 
 export const Bio = {
   name: "Anup Maharjan",
-  title: "Software Engineer",
-  tagline: "Software Engineer | AWS | Serverless",
+  title: "Full Stack Engineer",
+  tagline: "Full Stack Engineer — TypeScript, Node.js, AWS",
   location: "Kathmandu, Nepal",
   email: "anupmhrzn16@gmail.com",
   phone: "+977 9803874819",
   description:
-    "Software Engineer specializing in TypeScript, Node.js, React and AWS, with experience building production-grade serverless, microservice and multi-tenant SaaS platforms. Experienced in system architecture, AI applications, cloud infrastructure, security and payment systems.",
+    "Software engineer specializing in TypeScript, Node.js, React and AWS. Sole developer of a multi-tenant SaaS platform and its e-signature product, built from architecture through deployment: tenant-isolated data, subscriptions, billing, audit trails and security audit findings. I also own cloud infrastructure and CI/CD alongside application code.",
   github: "https://github.com/anup-mhr",
   resume: "/assets/resume/CV-Anup-Maharjan.pdf",
   linkedin: "https://www.linkedin.com/in/anup-mhr/",
@@ -32,10 +32,10 @@ export const Bio = {
 };
 
 export const stats = [
-  { value: 3, suffix: "+", label: "Years of experience" },
-  { value: 15, suffix: "+", label: "Projects shipped" },
   { value: 3, suffix: "", label: "Companies worked with" },
-  { value: 25, suffix: "+", label: "Technologies used" },
+  { value: 15, suffix: "", label: "Security findings resolved" },
+  { value: 6, suffix: "+", label: "APIs integrated at Palmmind" },
+  { value: 35, suffix: "%", label: "API response improvement at Palmmind" },
 ];
 
 export const skills: SkillGroup[] = [
@@ -253,7 +253,7 @@ export const experiences: Experience[] = [
       "Architected a multi-tenant SaaS platform with tenant-isolated data, subscription and entitlement management, billing, automated tenant provisioning and database migrations.",
       "Architected and shipped ghumSign, an e-signature platform with OTP-verified signing, PDF stamping, tamper-evident audit trails, document verification and Nepal NPKI/DSC certificate sealing.",
       "Resolved 15 security audit findings, including a cross-tenant authorization vulnerability, and implemented centralized entitlement and product-access controls.",
-      "Built an Amazon Bedrock AI trip planner, OpenSearch-powered property search, Stripe payment workflows, loyalty and coupon systems, and multi-channel notifications.",
+      "Built core capabilities for the Ghum Nepal marketplace: an Amazon Bedrock AI trip planner, OpenSearch-powered property search, eSewa, Khalti, GetPay and Fonepay payment workflows, loyalty and coupon systems, and multi-channel notifications.",
       "Owned AWS infrastructure and CI/CD using AWS CDK and GitHub Actions, while developing Next.js and React applications across products.",
     ],
     skills: [
@@ -265,7 +265,10 @@ export const experiences: Experience[] = [
       "AWS CDK",
       "Bedrock",
       "OpenSearch",
-      "Stripe",
+      "eSewa",
+      "Khalti",
+      "GetPay",
+      "Fonepay",
       "GitHub Actions",
     ],
   },
@@ -275,14 +278,16 @@ export const experiences: Experience[] = [
     role: "Full Stack Developer",
     company: "Palmmind Technology",
     location: "Lalitpur, Nepal",
-    date: "Nov 2025 - Feb 2026",
-    desc: "Worked across backend architecture, infrastructure and frontend performance.",
+    date: "Nov 2024 - Feb 2026",
+    desc: "Worked on agent.keepme.ai, a gym-operations SaaS product for a US company, across dashboards, backend services and frontend performance.",
     highlights: [
-      "Contributed to backend architecture and performance optimization, improving API response times by 35%.",
-      "Reduced Docker image size by 57%, improving development and deployment efficiency.",
-      "Integrated 10+ third-party APIs and optimized shared modules and frontend performance, reducing page load times by 25%.",
+      "Built tenant admin dashboards for email/SMS/WhatsApp templates, branch management, leads, follow-up scheduling and analytics.",
+      "Improved API response times by 35% by removing N+1 queries, adding Redis caching and database indexes, selecting required columns, parallelizing independent calls and bulk-fetching related records.",
+      "Reduced Docker image size by 57% by introducing multi-stage builds and Alpine base images.",
+      "Integrated 6+ third-party APIs, including Stripe, Twilio and Vapi.",
+      "Rebuilt akuzeling.com and palmmind.com for performance and SEO, adding content-update dashboards; reduced page load times by 25%."
     ],
-    skills: ["Node.js", "NestJS", "React", "Docker", "MongoDB", "AWS"],
+    skills: ["Node.js", "NestJS", "React", "Redis", "Docker", "MongoDB", "AWS", "Stripe", "Twilio", "Vapi"],
   },
   {
     id: 2,
@@ -335,9 +340,9 @@ export const projects: Project[] = [
     company: "Ghum Nepal Innovation",
     date: "Feb 2026 - Sep 2026",
     description:
-      "Online booking marketplace for homestays, hotels, resorts and guesthouses across Nepal. Built an Amazon Bedrock AI trip planner, OpenSearch-powered property search, Stripe payment workflows, loyalty and coupon systems, and multi-channel notifications.",
+      "Online booking marketplace for homestays, hotels, resorts and guesthouses across Nepal. Built an Amazon Bedrock AI trip planner, OpenSearch-powered property search, eSewa, Khalti, GetPay and Fonepay payment workflows, loyalty and coupon systems, and multi-channel notifications.",
     image: "/assets/projects/ghumnepal.webp",
-    tags: ["Next.js", "TypeScript", "GraphQL", "AWS", "Bedrock", "OpenSearch", "Stripe"],
+    tags: ["Next.js", "TypeScript", "GraphQL", "AWS", "Bedrock", "OpenSearch", "eSewa", "Khalti", "GetPay", "Fonepay"],
     categories: ["Fullstack", "AI Integration"],
     webapp: "https://ghumnepal.com",
   },
@@ -347,7 +352,7 @@ export const projects: Project[] = [
     company: "Ghum Nepal Innovation",
     date: "Feb 2026 - Sep 2026",
     description:
-      "Digital signature SaaS legally binding under Nepal's Electronic Transaction Act, 2063. Features OTP-verified signing, bulk sending, reusable templates, PDF stamping, tamper-evident audit trails, SMS notifications and NPKI/DSC government-certified certificate sealing.",
+      "E-signature product built on ghumCloud with OTP-verified signing, PDF stamping, tamper-evident audit trails, document verification and Nepal NPKI/DSC certificate sealing.",
     image: "/assets/projects/ghumsign.webp",
     tags: ["React", "Node.js", "TypeScript", "GraphQL", "AWS Lambda", "S3"],
     categories: ["Fullstack", "Backend"],
@@ -359,7 +364,7 @@ export const projects: Project[] = [
     company: "Ghum Nepal Innovation",
     date: "Feb 2026 - Sep 2026",
     description:
-      "Multi-tenant business software platform hosting Ghum Nepal Innovation products like ghumSign and the upcoming ghumPMS. Tenant-isolated data, subscription and entitlement management, billing, automated tenant provisioning and database migrations.",
+      "Multi-tenant SaaS platform hosting Ghum Nepal Innovation products such as ghumSign. It provides tenant-isolated data, subscription and entitlement management, billing, automated tenant provisioning and database migrations.",
     image: "/assets/projects/ghumcloud.webp",
     tags: ["TypeScript", "Node.js", "GraphQL", "AWS CDK", "Postgres", "GitHub Actions"],
     categories: ["Fullstack", "Backend"],
@@ -395,14 +400,14 @@ export const projects: Project[] = [
     company: "Palmmind Technology",
     date: "Nov 2024 - Feb 2026",
     description:
-      "SaaS dashboard for Palmmind's AI products where clients manage their chatbots, conversations, integrations and analytics, with 10+ third-party API integrations.",
+      "SaaS dashboard for Palmmind's AI products where clients manage their chatbots, conversations, integrations and analytics.",
     image: "/assets/projects/palmmind-dashboard.webp",
     tags: ["React", "Node.js", "NestJS", "MongoDB", "Docker"],
     categories: ["Fullstack"],
   },
   {
     id: 106,
-    title: "Akuzeliang",
+    title: "Akuzeling",
     company: "Palmmind Technology",
     date: "Nov 2024 - Feb 2026",
     description:

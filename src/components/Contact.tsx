@@ -118,7 +118,7 @@ export default function Contact() {
 
           <p className="mt-6 flex items-center gap-2 text-xs text-muted">
             <span className="size-2 rounded-full bg-green-500" />
-            Based in Kathmandu, Nepal. Open to new opportunities.
+            Based in Kathmandu, Nepal.
           </p>
         </div>
 

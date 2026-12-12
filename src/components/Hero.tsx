@@ -51,9 +51,9 @@ export default function Hero() {
             <span className="sr-only"> — Software Engineer specializing in AWS and serverless</span>
           </h1>
           <p data-hero-line className="mt-5 max-w-[52ch] text-lead text-muted">
-            A software engineer from {Bio.location} building production-grade
-            serverless, microservice and multi-tenant SaaS platforms with
-            TypeScript, Node.js, React and AWS.
+            A software engineer from {Bio.location} specializing in
+            TypeScript, Node.js, React and AWS. Experienced in building
+            multi-tenant SaaS platforms and cloud infrastructure.
           </p>
           <div data-hero-line className="mt-8 flex flex-wrap items-center justify-center gap-3 md:justify-start">
             <a
