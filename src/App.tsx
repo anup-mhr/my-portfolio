@@ -1,6 +1,7 @@
 import { useRef, useState } from "react";
 import { useSiteAnimations } from "./hooks/useSiteAnimations";
 import About from "./components/About";
+import ChatWidget from "./components/ChatWidget";
 import Contact from "./components/Contact";
 import Education from "./components/Education";
 import Experience from "./components/Experience";
@@ -36,7 +37,7 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
-      {selectedProject && (
+      <ChatWidget />      {selectedProject && (
         <ProjectDetails
           project={selectedProject}
           onClose={() => setSelectedProject(null)}
